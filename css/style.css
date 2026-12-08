@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #b176fa;
+  font-size: 24pt;
+}
+
+.comics {
+  width: 1150px;
+  margin: 10px auto;
+  border: 3px solid rgb(32, 0, 70);
+  box-shadow: 8px 5px 4px 0 rgba(30, 0, 57, 0.35);
+}
+
+#comics_title {
+  text-align: center;
+  font-size: 16px;
+  padding: 2px 0;
+}
+
+table, tr, td {
+  border: 1px solid black;
+  text-align: center;
+  vertical-align: middle;
+  border-collapse: collapse;
+}
+
+table {
+  width: 100%;
+}
+
+td {
+  width: 33.33%;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+.table_title {
+  background: #b176fa;
+}
+
+.table_title p {
+  font-size: 18px;
+}
